@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAdCUlEQVR42t17eZhdVZXvb+19zrnn3KnmkIHMhEgSSAKhBURJlGYSjCCJCIIgcWheY2Or7fSkEoeG9/r5ie2zUZ8ItMNnV7UKMok2VtS2QYaQhAQhIamqDJWpqu58xr33en/ce5NKUhmw7ffpO99Xw7333HP2Wnut31rrt9Yh/JkdzCCsBgHAagCrV4OJwPj/+WCG4L6LLOa64Ed93rNCcs8KeazPj3fQn7Tg3RBYDRDBNN878NAFuVpc7TRldnKducrgqdGBJUteSMYqg1b26j97BYwVpPrQWYulkCsEizcz+DSjuR0kLEHkE9E+QL+o2TwSMf+07eoNxaarnIxr0J+y8NVHFi10LdnNmpdbaVsgYUABxjAMA4IAYRFgE8AGKtQ7mekr9jteuIcA5m4IWnPIev4sFNAUPn74rNuFZf1PmZKuqhkwoJiIwCTqq6ZDCAFmMOBISKQldC3+ZRhYN2RXPreXGWKsCx15iP96AGNiZouZJTOLxt/m68M2oK/vIotW9urooYV/b+dT/wgFN6kZxUQACYtAkghEIKr/AhFB1N8nGWtwXFGJTDtvTaXNWv8n86cSwXD3seWk/2LhJREdF5B6mOVKIt3c+eDhxX/ttthfU2WdMJNFRMRHLZcPvqSGDQAANT5mw4mdEXYS6I22rl6I5dfVgDXjhkvr9exkb2+vWLFiBcasgg9b3+HnCyLSm/b1T+zIT7hWG74gUXGnJa1ASPkqa/51cWDg5wuI4p4eSKzsNeFDi+ZZjvyyqmo9nvAHBeSmLgjMfFARaLwvJNmJbxI7J8+KRr17XFpzK/eskMDR0YFOJHTDTcyxBO3r67OWLl1qiMgcufOD5eKHXNf9gmenugwAxQoWWcg1LronCvYEfu3vdmzY9MNly5ap6KHFjztZ+/K4prUgIRkEEDcEoyP3/5A26AhBuGkdRgkprCCM35i5ZsOz44VI63im2TBfDQD7qtWJEalpWulOEiK0bLFr69Prti9btkzVz++RK7DCACAi0q8VD3yyI9dydynyUaiWEgCcyWSdql+NSjB90LzWsuSOYrFYO7B0KfPjSxYbwuXK10YIIRv7i6YSaIxkBIDHuAEO6aipDwCAMYB0ARHKvwVw3UljQMN8zfPPP29PPnPe9WC+0TCfI4RodRwHbAyCIFBSyG1EeNJoPHBqNvtiUxHn+Zec7drus1ESa6UUSSmpNZOnSuA/ZiR/dmoqu+Hw+3WL+NGf3u1k7E8kVa2IhHWUv6MeAIB6yBsL7HyUWTSVwSwFU5KYaqGiZ0+6aeP+I/ODcS2AiMxgpfjulJP6H+2OOz0GUI58JHGskzjWAIQQwrIce64rnbl+FPz1ntD/ThLGn5xGraODleKdtu3AD3y2LEvYlo2CX7lteiZ/7/j3W2OSh8+5kJUAyBD4iK0hAQEF0pW6oCIFLV2ATT3jYYyT8dTDhVJsUp6VzYEWA3gSvSvEWCywjtz5zZs3W7kZp37cddxVSRJXd0fBc4JEKxFNSmfS2RTZ0lcRoiDQoe8jpIAByI5sy6qCVudvLY58TBt9oR/5TEKQ67iqXK182krZm3b71W8Y5vkMk2XDviWt3UbQ09V9236t1l0/w0oSMHtiDJyASUJyhCpnUem8BBoWctUX0RINwIj0GDc4XGsHrYLIwCJhuKGArv10XBdgZnsgLE6Z4bbuaALbJmYn7/tdRkWLLdu6hCEuzXuZ00MVIQgCEBGMMTqdScs4iqG1NkQkhBBQiYqZeaC1tfV0CwIxNNgYkBCwIEEACtUy4qGnuX3gm9QeboGxc2BtwCBYlKAkJmLfmf8Ap2seBBihX4C77rOY5v8WijwQm4YF0HjurJyMZfmV5K7M1S98hvsusmjZr9QxXYCIEgADzShARLyAKAawu/HzKADsqJXfKUh80bGdeYlKWAghAz8wRCSISNRByEBI4aRc9/RypWwI0CCixnUbt2AIQZY34y+pMPF8+Bu/iMnDj4KcFoAZUaSwf95HkJ44DxSMAETIpjPwF92J8tM3IIciNCzgmGl/PWdWany8s44T/hprPZTMbC0WT3Nt8VYhrcUqjnKxTmzXdakuhAARCeajFxIGQT06SGlTQzHMbAhgQQRmGERF4dkOgsVfwt7nAkws90EKByPuHNDE8yCiEoyw6+tLarAzE+C3LkJ++HGQ1QpmPb7wzXqaeO9JK6AZ85vCbx0ZmZ/NpD/LRi9Pe5m0AMApD4GKENZdgMYTvGmVgoSwLBtxHCUgUkIIL+15wiFLMIAwCRGGIXMSwXMEBQs+hdpzryIfDSJpnwvbzYFVCSA5BuAEAnc6TDPu8eH3rMMCAWDJYQJh0TP1evpXfFK1QFP4/uLIh3PZ9LPplPsezSZdqhR1sVpSpWopCYMgISJDROMpEQCM67hQSfJ4qVJc4gl7Giuep1gtKpbLlxer5TsqfuWHSaIG0+kM2Zl2MiqCk5uI4c7LAB0gpvR4BAkEx1Cd5yEmtyG/BEiA6pZYD5nExnEIcaIH04XheuhdeXhhJI4n/LbCyMfaW9rvVVqlC5WiMsZwwzzIdhy7LddqZ7M5obXmZmUCwDR+QEQiiiP2vPRbW7Kt3cO+n5vZ1jYwK9u+YU5rx8+m51q+OjWTf4+Vzs73g9rF4cAvdjOzIVsaM+EChHCA1hkQ4vAknoQElA9rwiKMnHI1RDwMhyJYpgaoCkziw0rKIIaBaxEzPUi3DIbcd5FFR4AFHXPnS6UrWvK5x2q1itJay0YqatKZjLSEjVpQHWLGz6uB/+uUZX8h7XlTgjAwnucJEgKB70MIAW5kHi2ZPII49P3Av3lWa0fvJmbnAGCWAgwiQwAHP5l4m9XxF18faHu/Ui0zrZYNn0Rw/n1w0i1gow4Pc43rKhYQWx+Au68P7E1EfMpbkKQmgHY9ZWaWHxEGzrBv+IzcVS+MNBKkYyugCX6b9+/P5NKpl9yUOz0MA2YA0rJEzsvCD/31Rqt7ksQ8PLOtrbizVv6O53q3VGtVlU1nrKpf22QMl/PpzAW1KDB1nIcAoG3btmzLRqVWuWR2a+cvDlaCzPTCC9+yznHbSPd//t+lo859rTRdJws/LfMzLoCJawCJcUGOQNBWBkkUQFg2LMsBGYVE2trbcq9pXXfnTembhn94LKrs8Hqc2VpGpLaXRm/qyLc9WKgUNQDkcnkZhWFJG3Xnvt9vvXfJkiUJAPSXRr89Md926/5qSUlpUcqydCWonCWklcm52RcqftVks1kRBAG01gCgU05KJjrZKxQWTMnnRw9Fm24BrGb8gDoKrcs2+G/45CQ1+W0QqkoMAWN0A/wIzHU3lrIBiqwhhASzATODmdlxUuTHXHw1l51+OahSNzQ6fjl8oOEfRHSthmEhRNKSybu10H86rPq3zOrqerVJZPSXC+9tz7fdur9SVAymvJeRB0ojn5vd2vXqpk2bHDN18qZ8JregVC79g23Zq1Ipty0MAxHFoerItU0cKRc/RkSf6WO2mKGB1SAiHqiFF7GKpe3lIKIiDANSElqyrTAwSFQCx3LAYFSq1QbgShhuQFqjLjYM2ELLufu2ezQR5WMxxjTW/ImIezZtcv5i6uRXHTc1LeOkRTWo9W7YNXTjFaefHm1iduYDag8qHdqn31uWbIuj2KTTacsP/ZemZVoWAxBElAxWCqtTjvu5iSlPbi+PXpR2vKeUVqSNZsdxRBTFQ6lcy9xJRLUx5fP/as+1fKwaB4ijkBlEnusiCCP86KFH8evfPoNiuYJTujpwxaVvwxWXvA1xEkNrg7GRiJl1NpOTpUqpb2a+7eJmfYOTqP3xm40b2wZKhT01Zt5RLfU2ylv01HdeAkB/uXBPmZkHyoVksFJUo0Zzf7lwTeM6DgBsHRm5rL80+ovmdbeNHrh+WCe8s1pOBsoFsyuo8s7q6MLm/ftLhdU+M++sluPBcsEMlIu8Nwr4+f5tvOiy5YzOaYz2Uxn5iYzOqYyu6bz8w7fzYLnIO2tlHqwUeUe1xDuqJR6sFJMSM28d2f/dZip/0pygGhmpQMAuhf76TUP73svMMMaIzXX2R/cXCjNsy/pgOagaIiLPS8tyrfz7gdz6nzaETQBAJMmLLPHxRjbpzG7v+kG5UvlcLpOzAE481wOTNRMAtldHF6ZSzp0jfkUbNhYJQSQApRJ86I5PY/2zL4DSaXTNmIZzl70F2QldkJk0Hv5+L7705a8hl87CmMM2WFaCqslms1duGd573gKiuI/ZOinaCwC2lwtPbG/sTk9j17lxgR2V0pfKzDxYLiaDlWLS+P+TY885xrUtABislJ4YMYr3RL7ZNrr/7cxMg9XiV+vXKSQ7qiXuLxW4wIrvf+wxxikzWU6dy29acQNv3LWT94Y1/vm6dTzt/GUsTp3DLQvO5XWD/TwUVg+zgv7SqNkTBbw3CkrbiyMrmtXucS2giZKqGtw0K9u+gZmpGaaISP3Hjh2eYfNeP4kAggAgS35FM9QjTRJmrDK7D7+hYWYikawKwqAIgKQl+omI2WBZZBRAzVjHEBDY9PKrIGPAgvDxO27DtClTUK7W8ObFi7Hq5uthohjlchlbtw8g5ThopuPMDCklRVHISut8W0tbT39x5MNEZJobetxM8PTJkw80QXHseZPbcudn0plpURQaMCPluqS13taf69jSQFQeq8w1Y4CHiMxarJXTMp27k0StiZOkNpzr2DoYBLMd23pDEPpMjftwg+BwU6lGXV+HcNEIgwQgUQqN0AbbsuoMbUMBTUAUQpBSifFDn6Vl3bNtdHTaSiLdzd3iRKkwHREzG5QcX5mSNoPZgMi4VgoA1i0jUswscQzitHksxVLNzJTNq/uSJLl9CVFi4uDTGTdjszamSfsSAcooLDxzHpBKgbXB3V/+39g62I9s2sNTzz2L+x74Ach20NnVgTmzZyKKIghxtDhCCJEkiclkMikjeF69q7yaTqoaHHPoxgdvjlk1k34W9V155WR7DA1ApE50Bl1tdP/24sjKTDpza9mvaGoQoQ3zRc2v4YI3LsHChQuw8cWNeObZ5/HWK9+NaVMm45XXtkFrDY5jXHnpxZg2aTJGSkVYlhxvM43jOKJWq5WFTF480lXFyQAjEfEr5XIngeZEUXTwewaAgt57sn2FPmaLiJiI1M5q6ca0l34wUYkxxogjqkgYw8i4Hu647VawUvAyaZQrVbz00qY6zIPQesoEfPjWG+HHIYSgYyrdS3lkjPnb2bmJ+xo5B5+0Anp7ewUAZJnnOKlUi1KqSeeQAQMGowCwdu3aEwq+jEgN1g5MHgr9b3rpzD8rrdwkSYjGqaellChUyrjmistx7XXvQnBgBCk3BcfzIKVEUqngUx+/HXNnzkIQBOOavzFG5zJ5WSqX7pqRb7tvvE7VCWNj14oVBAAJzBlZ20USx7rR22v6mDmJ1pgaKpe72BKrhBAfTae8rmK1ZJiZxDG2jplhSwsDu3fhE3/zYax7cQO2b+tHOp+HPzyCi6+8DLfeeB0KlRIsyzrse035XdeT5Wppy/R86+caIdC87ubo0uaJlpguAHAj4SAiFiAQqBMAli5dOm5rbPPo0PShqHYX2/KlrJf5ewZ3FSpF3SBNxxVeaQ1LSoAIV1+/Ci9u2IT77/0KUraNoFDE9NNn4yt3dSNO4qOUNuaF8ewUjOF/aWyCGK8YOqECmoat4uSURqV00E8JgFJq0bEaKzsrpTvaM23rs076U0Q4pVAp6iSpE6jHsRq05vOIEoVqrYoHvvEVXHjeuVg8fwHWrPkMMo6De++5G5MnnoIoig+a/niUnAY40epVZqa1f3h7fG3DJ4VzBNRTzAokxKIxkYKawg9Wit9qz+a/YoxuHa0UVVPw8fxdGwOtNbTWcGwbv/rN03jTmy9F708ew7lnzEM2m8FopYgbrl2OR574V5y96ExUqtWDpj+e8AyQZkUpYe8jIl56DNr4pOcDpJRmbAeKmUUYBLBta+Euf2RqM90lIjNYLv5VV7blA6O1cqyUYiGEdZAHb7DC5pAroSWXQ1u+Fe35NvzuhfV4z3tX4R3L347rV7wT+yrFg+dpw5h3+mkIx+x887MjqsHE89LSr1b3K2Oea6T45j+lAGP4yLSZjNYqn855Ycy3EBFvBmgPc4YId5bj0BhmC2MYY25kdOm0h0w6DRAhjhM8+dRaXHfjKjz8syexeMF8/PyJH+Huz/93eJ57uHAEBGGI8UjYsaVwLpe3YTjWzB+Y3d5eaiz3D7WAOrgpZaKjWF8iWQ1r7KXcjwxU909aQBQn1dItLdmWiWEUsjFGCCJ4rgtmRspxIKXE5pdfxb8/8xxa3DR6H3oUH/zAR2C7KUydMgle2sWc02aiUCohSZJ6WlgfC4EkghB0kAXnsWx4Q8eZTFZGUfhvlaDyplkt7T9tuuSxpLNONgqQ4BE6OsmgJElMPpvrUL7+3mC5+HMhrc9WgxoLIURbJo+CX8HmV7Zg3tw5+O2z63D7Rz+FAweGseTcs3Hu4rNw1WUX4+2Xvg0zJ01BLQlRa7TapCXrArNBog1Cw9ANt7GEQEoKWFLAANAMMNhkvLTwg9pnpmdb7wKAnp6eE06o0ElkcBbVecK/6ci33VOslhQRWUckHJzOpMkVDoq1MrTWICI8+INe/J9v/zNSmTR+9uPvoViu4HfPvoA3zJ2DWTOmwbZtCCKQEIdyeSJIAogZhUhhT8wYVYzAEDTXSVAQI0NAqwSmuAKtjjReJitKlcqLs1raz27EfDqR8Cc7IlNn26R8TbE+ahijWXUFfmBqpmZSKUd2ZPL0cv82PPzok7j5xuuw8trlSKVSmDIpgxtXrkCkI0RRDGaGMgxoDdEgOG0CipHCa77GsBGImSBIwLUlXCkhBQCuTwccMAZ7/RittYjPcbPwpNg5xjj1H2VQskmDbQ8KU2wjXiMStjGGjwxn2hh05lrxu40b8fy69bjpPe+CbdtwhINa5EMphQa7hLEjXmMmWiDYYKCm8FpMiFG3hLRlQQjCUNXHtpES9lYDxEojbUtMyWcwq6MVba7LAowOFYxcnI3momVqYTVAa07EA57IAsbmzoPFYpdwZAAiC2PoJ2MMtDFIux6eXrcO71p5My5cdiFuvfE6VCo1ENWajdO6b0t5WNxmAJIArQ02VBSGtIAkwBMCjm1hy0gJv3htB9bvHUE5DFGnfxuzMFKgzUvh/KkT6eJZp2p38sTOB/fuvefmVrqpZxz253VZQFP4l/fvn9Saz3yBGDdoNm6jDdbsbSObzcCBhXJYwyXvvB4L5s7BP91zN2q+f7B7czzfsggIEo0XqxqjRsAhRtq2UYwVHnqlH7/cthNRouBYElKIwxbMhnWiDZSKkXddrFg4l686+wxreHj4r1ad2vWNZuPldSug+cWtxZHLcl76vozjTh6tlqC1Pph9CSHgOg5+0fcbvPjSZty26iaUK1V0dXVCJclBUz+W4ASCTYzhIMF6nxFAIGtJWFLgmaED+OHGLRgqVeHaFgQRNHhMt5tBzAwvQ0QCghiKgXh01Fy16A10w5lzyjvLldM/cdqk/eOQO8d3gWYRM1guL3dTzo9BEMPlgvI8V+Zsj4phDcyMUrmCK95/G1556fdYfs2VEEKgs6MNcZ0vOMq/x2aRFhGM0dhSSfBaTLAsCx22jd1VHz9+eTt+NbgbEkAmZUMxQx/hMiAy7KQEK/WQVOGPEyFYQl6Tacld/cjGLWrmhAktV87ovAhA7+q1ayUAdVIK6O7uFgB4oFqdJMh8l8EiCAKdclLW1m39+N73e/H4Y0/i4393B9599VW49cbrsOTshVhw+htQ8iuIYwVqJCo0ZmaNG4PNVoPoGAkTbI+AmnSRTwsUggiPb92Gn20dRCmI4Nk2mADVJAfpsOFQDS8tVRx/Xn/wqu7mnHwCfM/79iNrKOXdufa1Ab7wlPzrx4Bmb3CwWnpfSyb/QKlSVIbZasnm8d3eH+GB+76La1dejbdfdjG6OjqQ8dII4hBhGMG2JCQAwwbMQNKYA4IxIACRYRQSg/1aoAILVW0wVKrg+aFhPL1jCCNVH7YlYQsBjcNGAA/9w2xgO8Kw3p584B1zsBrA5G/V4+fQBzWwVsgJhd05LzXhhoWzpnz9nDOGwEw4WRdoVkzGmArXRxFJSomKX8XKq6/ETe++FhIC1chHnCQYLRfhSAFbAJUowUhiUEwMIggoA0AwtFawpYBvCDuqIV4pVLF5zwFsK5ZRqQUAGI5tIe1YMKgnO6CmBY0ZAOMG7NkpwbXKsyAwenoFVn6obgT8QQIt1finhwbKYXzX1885YwgreiROAIJHYoBhZtpeKDxVqpaHPNebHISBEUKIOE4OJi8kBGwhYMDYU4uxOyEEwgJJB7FksGFAcj3/d9MgKeGBMSflYELGw6y8hy2jZWzYO4Ltw6OIlQYsCUkNSXmMzfOhQWAGCagYzJhXn6HtAbq7LaxerUEE9PQIGbTdGL/vL7egu8/C/AOM3tcZBg82KmulqzKp9E+DKDBGa1Cj/uRGtjYaJtgeAhWyEWiDHcUKfn9gBAOFMsphjFApSCHQ5rmYmPMwq6MNczpa0Jl2kbEsJMagEifYNlrCU9t3Y93QfkRhBMexYcn6YIUZZ6nMbNjxBEfBZ9R/u+auEzp59/0u1twSvq4w2FTC9tLoTblM9kGlFeI4VkRkWQQMVmMeMI6pKsO/HdiNX/XvEoOlKkySMAQx6vFaMJGANk1CAdmUg1kdLThn0gQsmtSBSRkPkgRCrdE/WsLa/l14Ztd+VIMQlmXBtgTqvCuPmXwCQDDseMJEUS/r+Js617oeN18ycnBu/u6eFtnZ8kYE/puFqv0o+eh7N6C7m7BmjXndidD28ujydMr7tuu4nbVaSe3xE9pGGfkf+wr4102vYXepAkkMRwpAWmAhwVoBSQIkMRNB19GQhTaMhAEYRnvGw5IpE/CmqafgtPYWuHbdG7cXyvh1/y48s2sfDlR9gAHLlrCEgBg738Js4KYFaw2OwmHFYq8xHFgWdcCyphjNL8PwZ/Vt73jieEB43Fqgr6/PWrZsmdq0b99pXa25ryrbueKXBYV/ee6l4qOvDq4H8fq2lLVZCzFIgjlSPMFAzDY6ORMkl5CUM8lJAVEIJEoTEUhAEIgSw1BKwbYtzO9qx1tmTsaZp3Sg3U3BlhJ7qz6e3b0P64YOYOtIAZUoqY9/C2pGBACkGwmHyOezSHdMQG3/vvUhi68lqy67vw4cx48C9Hqe+nhq3+hNfcVIfLH7H5+gH961D8eZz8SXezyZFefBWFcTeDk57jQCgDgE2CiCIEEsDIOipD4ANaklg4WTu7B4YidOa29BV8aDIMLeSg2DxQp2lqoYDSJEKoFtWcYTwuS9lOW1tmF4pFAbHhm5a+3VF31JNV2hmwXW0H/+oalGfX3w6RABwHR3C2BpPdmYf6B+x82bCVhaf71y5aHw8+2Hco6Rlxqt3kegiymdcaESIApABpoEGGARayZjDKSU1JVOYUZbK2a0ZnlqSxZdaZdd22bNzJHSsmKIhjWhf9cetdev9WwcGrkbt1/9EgBCd5/EmmXqj/7cIDPL1WvX0pqlS/WJGqEAE3p6BTZvJqxZc3Axzrd+fLoh+52k9XIYPheuaxMI0AqkE0gQjDFIVMJam/ogmGVB2jaEZYOFgA5DsFKvwoiHsX/0+7jrAxsBYAWz7D1JHuD/7WNzzITeXoHNm3ksEjvfeWQOh/FFRsjzpFJnQYgZALUQwYFlg7QGjFYAVyGtfdrwFibxrC343668YPa6Hy1YEAPAu3p6ZO8R1/7TfXK06TprlukjIaTl/r7WsHKgzZBpY8vzHDahNqJke3ap+v7LR3AkwdHdZwFrzR8i+J/Gg5P14quOI2vW6ONhar1O75HY3EUNjDEnPP/P7tlhZsLq1YT58w+ta/NmxurVjEN9lT/q8X8BKUddQyevNiYAAAAASUVORK5CYII=">
+  <title>Palmas | Siargao map and day-trip planner</title>
+  <meta name="description" content="Palmas is an interactive map of Siargao with photos, a short history and fees for each place, and a day-trip planner.">
+
+  <!-- Bootstrap and Leaflet -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Icons -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 14c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 19c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/></symbol>
+      <symbol id="i-island" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M12 20c0-3.5.4-6.5 1.6-9.5"/><path d="M13.6 10.5C12.2 8 9 7.2 6 8.6M13.6 10.5C14 7.600 16.600 6 19.500 6.600M13.600 10.500c-.4-3-2.400-4.800-5-5.300M13.600 10.500c2-1.600 4.800-1.600 6.400-.2"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C4.500 10 10 5 19 5c0 9-5 14.500-14 14z"/><path d="M5 19c3-4 6-7 10-9"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.200-4.200"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main">
+      <div class="container-xl">
+        <a class="brand" href="#home" data-nav="home">
+          <img class="brand-mark" src="data:image/png;base64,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" alt="" width="48" height="48" decoding="async">
+          <span>Palmas</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav nav-center">
+            <li class="nav-item"><a class="nav-link" href="#home" data-nav="home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#explore" data-nav="explore">Explore the map</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about" data-nav="about">About</a></li>
+          </ul>
+          <div class="nav-tools">
+            <button type="button" class="chip-btn" id="navTrip">My trip <span class="count" id="tripCount">0</span></button>
+            <button type="button" class="chip-btn" id="helpBtn">How to use</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Home page -->
+    <div id="view-home">
+
+      <section class="hero" aria-labelledby="heroTitle">
+        <canvas id="waves" aria-hidden="true"></canvas>
+        <div class="container-xl hero-grid">
+          <div class="hero-copy">
+            <h1 id="heroTitle">Find your way around Siargao.</h1>
+            <p class="lead-copy">Explore <span data-site-count>8</span> places on one map, see what each one costs and how to get there, and line them up into a day trip.</p>
+            <div class="hero-actions">
+              <a class="btn-x btn-sun" href="#explore" data-nav="explore">Start exploring</a>
+              <a class="btn-x btn-ghost" href="#moods">Browse by kind of day</a>
+            </div>
+          </div>
+
+          <div class="deck-wrap">
+            <div class="deck" id="deck" role="group" aria-roledescription="carousel" aria-label="Photos of places in Siargao">
+              <div class="deck-stack" id="deckStack"></div>
+            </div>
+            <p class="visually-hidden" id="deckLive" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--foam" id="moods" aria-labelledby="moodsTitle">
+        <div class="container-xl">
+          <h2 id="moodsTitle">Pick a kind of day</h2>
+          <p class="section-intro">Choose a type and the map filters to match.</p>
+          <div class="mood-grid">
+            <a class="mood mood--surf" href="#explore" data-mood="Surf">
+              <h3>Chase waves</h3>
+              <p>Reef breaks and long beaches for watching or riding the swell.</p>
+              <span class="mood-count" data-count-cat="Surf"></span>
+            </a>
+            <a class="mood mood--island" href="#explore" data-mood="Island">
+              <h3>Hop between islands</h3>
+              <p>Sandbars and palm-fringed islets, all a short boat ride away.</p>
+              <span class="mood-count" data-count-cat="Island"></span>
+            </a>
+            <a class="mood mood--nature" href="#explore" data-mood="Nature">
+              <h3>Slow down in nature</h3>
+              <p>Rock pools, caves and lagoons to swim, wade and paddle.</p>
+              <span class="mood-count" data-count-cat="Nature"></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--foam" id="tips" aria-labelledby="tipsTitle">
+        <div class="container-xl">
+          <h2 id="tipsTitle">Before you go</h2>
+          <ul class="tips">
+            <li>
+              <div><h3>Check the tide for Magpupungko</h3><p>The rock pools are best around low tide. Arrive one to two hours before it, and check a tide chart for Pilar.</p></div>
+            </li>
+            <li>
+              <div><h3>Book boats ahead</h3><p>Island-hopping trips usually leave from General Luna in the morning, and a Sohoton Cove trip takes most of a day.</p></div>
+            </li>
+            <li>
+              <div><h3>Go with a guide for caves and coves</h3><p>Tayangban Cave Pool needs a guide, and Sohoton Cove is normally visited with one.</p></div>
+            </li>
+            <li>
+              <div><h3>Carry cash, water and a hat</h3><p>Small fees and snacks are usually paid in cash, and several stops have little shade.</p></div>
+            </li>
+          </ul>
+          <p class="fineprint">Prices, tides and boat schedules change. Confirm with local operators before you travel.</p>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- About page -->
+    <div id="view-about" hidden>
+      <section class="about-hero" aria-labelledby="aboutTitle">
+        <div class="about-wrap">
+          <p class="about-kicker">About Palmas</p>
+          <h1 id="aboutTitle">A small map for a big island.</h1>
+          <p class="lead-copy">Palmas is a free guide to eight of Siargao&rsquo;s best-known places. It helps you decide where to go, and in what order.</p>
+        </div>
+      </section>
+
+      <section class="section about" aria-label="About this website">
+        <div class="about-wrap about-layout">
+
+          <article class="about-block">
+            <h2>Why it exists</h2>
+            <div class="about-content">
+              <p>Siargao is easy to love and surprisingly hard to plan. The places are spread along a long coast, some need a boat, and the tide changes what is worth visiting and when.</p>
+              <p>Palmas puts eight popular places on one map. Each one comes with a photo and the practical details you need: a short history, the best time to go, what it costs, how to get there, and a safety tip.</p>
+            </div>
+          </article>
+
+          <article class="about-block">
+            <h2>What you can do</h2>
+            <div class="about-content">
+              <ul class="about-list">
+                <li><h3>Explore the map</h3><p>Every pin shows a photo of the place. Filter by type, search by name, or switch between map, terrain and satellite views.</p></li>
+                <li><h3>Read before you go</h3><p>Each place has a short history, what it costs, practical tips, and links to learn more.</p></li>
+                <li><h3>See how to get there</h3><p>Choose where you are starting from, or share your location, and Palmas shows the distance and rough travel times by motorbike, van, tricycle or on foot.</p></li>
+                <li><h3>Plan a day</h3><p>Add places to My trip and see the total distance and a rough travel time. Then open the route in Google Maps.</p></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="about-block">
+            <h2>Where the name comes from</h2>
+            <div class="about-content">
+              <p>The first European record of the island, from 1543, calls it <em>Isla de las Palmas</em>, or Palm Island. Palmas keeps that name because it is short, easy to say, and still fits: the island is lined with coconut palms.</p>
+            </div>
+          </article>
+
+          <article class="about-block">
+            <h2>Good to know</h2>
+            <div class="about-content">
+              <ul class="about-notes">
+                <li>Some pins are approximate. The place page says so, and Open in Google Maps gives the exact spot.</li>
+                <li>Distances are in a straight line and times are rough estimates. Boat transfers are not included.</li>
+                <li>If you share your location, it is used only in your browser to draw the map and work out distances. Palmas does not store or send it anywhere.</li>
+                <li>Fees shown for each place come from visitor reports and travel guides, and the history is a short summary. Prices, tides and boat schedules change, so confirm with local operators before you travel.</li>
+                <li>You do not need an account. Your trip is saved in this browser, on this device only.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="about-block">
+            <h2>Credits</h2>
+            <div class="about-content">
+              <p>Place photos belong to their original photographers and are shown for this school activity. Map tiles and satellite imagery are from Esri, with map data from OpenStreetMap contributors. The site is built with Leaflet and Bootstrap as a JavaScript functions and events activity.</p>
+            </div>
+          </article>
+
+          <article class="about-block about-block--cta">
+            <h2>Ready to look around?</h2>
+            <div class="about-content">
+              <p>Open the map, pick a place, and see what it takes to get there.</p>
+              <a class="btn-x btn-deep" href="#explore" data-nav="explore">Start exploring</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- Explore page -->
+    <div id="view-explore" hidden>
+      <div class="explore" id="exploreGrid">
+
+        <aside class="side" aria-label="Places and trip tools">
+          <div class="tabs" role="tablist" aria-label="Sidebar sections">
+            <button type="button" role="tab" id="tabPlaces" aria-controls="panelPlaces" aria-selected="true" data-tab="places">Places</button>
+            <button type="button" role="tab" id="tabTrip" aria-controls="panelTrip" aria-selected="false" tabindex="-1" data-tab="trip">My trip <span class="count" id="tripCount2">0</span></button>
+          </div>
+
+          <div class="side-body">
+
+            <!-- Places: list and detail -->
+            <div id="panelPlaces" role="tabpanel" aria-labelledby="tabPlaces">
+              <div id="placesList">
+                <div class="finder" id="finder">
+                  <label for="searchInput" class="visually-hidden">Search places</label>
+                  <div class="search">
+                    <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+                    <input type="search" id="searchInput" placeholder="Search by name or area" autocomplete="off">
+                    <button type="button" id="clearSearch" class="icon-btn" aria-label="Clear search" hidden>
+                      <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+                    </button>
+                  </div>
+                  <div class="filter-field">
+                    <label for="typeSelect">Type of place</label>
+                    <select id="typeSelect" class="type-select"></select>
+                  </div>
+                </div>
+                <div class="list-head">
+                  <h2>Places</h2>
+                  <span id="resultCount" class="muted" aria-live="polite"></span>
+                </div>
+                <ul id="siteList" class="site-list"></ul>
+                <p class="kbd-hint">Press <kbd>/</kbd> to search and <kbd>Esc</kbd> to reset the map.</p>
+              </div>
+              <div id="placeDetail" class="detail" hidden></div>
+            </div>
+
+            <!-- My trip -->
+            <div id="panelTrip" role="tabpanel" aria-labelledby="tabTrip" hidden>
+              <div class="panel-head">
+                <h2>My trip</h2>
+                <p class="muted">Pick the places you want to visit in one day. Add two or more and Palmas shows the total distance and a rough travel time, and opens the route in Google Maps. Stops are listed in the order you add them.</p>
+              </div>
+
+              <div id="tripEmpty">
+                <div class="empty">
+                  <p><strong>No stops yet.</strong> Open a place and choose Add to My trip, or start from a ready-made day below.</p>
+                </div>
+                <h3 class="templates-title">Ready-made days</h3>
+                <div class="templates" id="templates"></div>
+              </div>
+
+              <div id="tripFilled" hidden>
+                <ol id="tripList" class="trip-list"></ol>
+                <dl class="trip-summary">
+                  <div><dt>Stops</dt><dd id="tripStops">0</dd></div>
+                  <div><dt>Straight-line distance</dt><dd id="tripDist">0 km</dd></div>
+                  <div><dt>Rough travel time</dt><dd id="tripTime">0 min</dd></div>
+                </dl>
+                <p class="muted small">Distances are in a straight line. Time assumes a winding island road, and boat transfers are not included.</p>
+                <div class="trip-actions">
+                  <a id="tripGmaps" class="btn-x btn-deep" target="_blank" rel="noopener">Open route in Google Maps</a>
+                  <button type="button" class="btn-quiet btn-quiet--danger" id="tripClear">Clear trip</button>
+                </div>
+              </div>
+            </div>
+
+            </div>
+        </aside>
+
+        <div class="map-wrap" id="mapWrap">
+          <div id="map" role="application" aria-label="Map of Siargao tourist places"></div>
+
+          <div class="map-top">
+            <div class="map-tools">
+              <div class="seg" role="group" aria-label="Map style">
+                <button type="button" id="baseStreet" aria-pressed="true">Map</button>
+                <button type="button" id="baseTopo" aria-pressed="false">Terrain</button>
+                <button type="button" id="baseSat" aria-pressed="false">Satellite</button>
+              </div>
+              <button type="button" class="map-btn" id="resetBtn" title="Fit all places (Esc)" aria-label="Reset view">
+                <span class="map-btn-label">Reset view</span>
+              </button>
+              <button type="button" class="map-btn" id="locateBtn" title="Find where you are on the map">My location</button>
+            </div>
+            <p class="map-hint" id="mapHint">
+              Tap a pin or pick a place from the list.
+            </p>
+            <p class="map-hint map-hint--warn" id="mapFail" hidden>
+              The map could not load. The list and trip still work.
+            </p>
+            <p class="map-hint map-hint--warn" id="tilesNote" hidden>
+              Map tiles could not load. Pins and tools still work.
+            </p>
+          </div>
+
+          <ul class="legend" aria-label="Pin types">
+            <li><span class="legend-dot legend-dot--surf" aria-hidden="true"></span>Surf</li>
+            <li><span class="legend-dot legend-dot--island" aria-hidden="true"></span>Island</li>
+            <li><span class="legend-dot legend-dot--nature" aria-hidden="true"></span>Nature</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer" id="siteFooter">
+    <div class="container-xl footer-row">
+      <p class="footer-name">Collin Grace C. Cabardo</p>
+      <p class="footer-course">IT 012 Platform Technologies</p>
+    </div>
+  </footer>
+
+  <!-- How to use tour -->
+  <div id="tour" class="tour" hidden>
+    <div class="tour-spot" id="tourSpot"></div>
+    <div class="tour-card" id="tourCard" role="dialog" aria-modal="true" aria-labelledby="tourTitle" aria-describedby="tourText">
+      <p class="tour-step" id="tourStep"></p>
+      <h2 id="tourTitle"></h2>
+      <p id="tourText"></p>
+      <div class="tour-actions">
+        <button type="button" class="btn-quiet" id="tourSkip">Skip tour</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn-x btn-outline btn-sm" id="tourBack">Back</button>
+        <button type="button" class="btn-x btn-sun btn-sm" id="tourNext">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Messages -->
+  <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
+    <div id="appToast" class="toast toast-app" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex align-items-center">
+        <div class="toast-body" id="toastBody"></div>
+        <button type="button" class="btn-close btn-close-white me-2" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Photo viewer -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <div class="lightbox-bar">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+      <button type="button" class="lightbox-btn" id="lightboxClose">Close</button>
+    </div>
+    <div class="lightbox-stage"><img id="lightboxImg" alt=""></div>
+    <div class="lightbox-nav">
+      <button type="button" class="lightbox-btn" id="lightboxPrev">Previous</button>
+      <button type="button" class="lightbox-btn" id="lightboxNext">Next</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/helpers.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/photos.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/places.js"></script>
+  <script src="js/travel.js"></script>
+  <script src="js/trip.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/tour.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
